@@ -1,2 +1,2 @@
 # The-Use-of-Multiple-Regression-Analysis-in-Customer-Satisfaction-Measurement
-This article discusses the use of multiple regression analysis in customer satisfaction research and measurement. 
+This article discusses the use of multiple regression analysis in customer satisfaction research and measurement. It discusses the benefits of  utilizing it  for predicting customer satisfaction, the challenges of  using  it, and possible ways in which results may be misinterpreted. It then discusses  methods by which the issues of using it may be   ameliorated.  This is a non-technical article published by the Professional Marketing Research Society,  a newsletter catering to market researchers.
